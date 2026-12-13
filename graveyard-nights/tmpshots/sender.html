@@ -1,8 +1,0 @@
-<!doctype html><meta charset=utf-8><body>s
-<script>
-const files=["01_menu_maps.png","02_gameplay_gloom_mire.png","03_boss_starless_abyss.png","05_gameplay_cinder_dunes.png","04_levelup.png","06_boss_crimson_keep.png","07_heroes.png","08_shop.png","09_gameplay_frostbitten_wastes.png"];
-(async()=>{
- try{for(const n of files){const b=await (await fetch(n,{cache:'reload'})).blob(); parent.postMessage({gnFile:n,blob:b},'https://appstoreconnect.apple.com');} parent.postMessage({gnDone:true},'https://appstoreconnect.apple.com');}
- catch(e){parent.postMessage({gnErr:String(e)},'https://appstoreconnect.apple.com');}
-})();
-</script>
